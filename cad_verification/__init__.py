@@ -64,6 +64,7 @@ from .verification import verify
 
 
 _LAZY_EXPORTS = {
+    "compare_mesh_surfaces": (".surface", "compare_mesh_surfaces"),
     "GeometryContract": (".geometry", "GeometryContract"),
     "geometry_contract_from_mapping": (".geometry", "geometry_contract_from_mapping"),
     "load_geometry_contract": (".geometry", "load_geometry_contract"),
@@ -146,6 +147,7 @@ __all__ = [
     "VisualViewEvidence",
     "compare_bounds",
     "compare_images",
+    "compare_mesh_surfaces",
     "compose_item_results",
     "compose_semantic_result",
     "compare_scalar",
