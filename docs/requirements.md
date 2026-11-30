@@ -1093,3 +1093,6 @@ selection, Forge compilation or publication.
 
 Preview/presentation generation is outside this initial base-runner contract.
 
+## Sampled mesh-to-mesh surface comparison (#84)
+
+Compare two already exported STL files in their original shared millimetre coordinate system. The caller supplies tolerance, area and centroid sample counts, deterministic seed and bounded batch size. Compare both directions using nearest opposing triangle distances. Return structured evidence including sample counts, maximum, p95, RMS, worst point, count over tolerance, bounds, triangle count and watertightness. No alignment, scaling or repair. A mismatch raises VerificationFailure with the full evidence; invalid settings raise VerificationConfigError and malformed/unmeasurable meshes raise MeshLoadError. A sampled pass is not exact BREP equivalence. Native export and model-specific policy belong to consumers.
